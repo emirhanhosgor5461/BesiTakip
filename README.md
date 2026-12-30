@@ -16,7 +16,7 @@ Kurban satış, hisse, müşteri ve ödeme süreçlerini takip etmek için geli�
 - SQL Server
 - Git / GitHub
 
-## Çalıştırma Adımları
+##  Kurulum Adımları
 1. Depoyu indir veya klonla (`git clone`).
 2. `BesiTakip.slnx` dosyasını Visual Studio ile aç.
 3. `App.config` içindeki veritabanı bağlantı dizesini kendi SQL Server bilgilerine göre güncelle.
